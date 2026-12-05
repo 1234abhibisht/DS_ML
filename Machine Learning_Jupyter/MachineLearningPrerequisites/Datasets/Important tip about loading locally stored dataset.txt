@@ -1,0 +1,2 @@
+always store dataset in same folder where .ipynb file in which the dataset to be loaded is
+also always add extension of file after filename while loading in pandas
